@@ -1,0 +1,49 @@
+{
+    "servers": {
+        "shadcn": {
+            "command": "npx",
+            "args": [
+                "shadcn@latest",
+                "mcp"
+            ],
+        },
+        "tavily": {
+            "url": "https://mcp.tavily.com/mcp/?tavilyApiKey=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"
+        },
+        "context7": {
+            "url": "https://mcp.context7.com/mcp",
+            "headers": {
+                "CONTEXT7_API_KEY": "ctx7sk-d05ddcc7-3bf7-43af-8cb0-94090e80c699"
+            }
+        },
+        // ReflectRiver.com Supabase
+        "supabase": {
+            "url": "https://mcp.supabase.com/mcp?project_ref=dpdalbvfjthlzvhewafg",
+            "headers": {
+                "Authorization": "Bearer sbp_ee7160bec133927658b042cf35275c6f86460193"
+            }
+        },
+        // zaprint.com Supabase
+        // "supabase": {
+        //     "url": "https://mcp.supabase.com/mcp?project_ref=vrophynbllitygxpixdt",
+        //     "headers": {
+        //         "Authorization": "Bearer sbp_5305be57cb28c54ee59806699b2ebfca108c03f7"
+        //     }
+        // },
+        "dodo-knowledge": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "mcp-remote@latest",
+                "https://knowledge.dodopayments.com/mcp"
+            ]
+        },
+        "next-devtools": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "next-devtools-mcp@latest"
+            ]
+        }
+    }
+}
